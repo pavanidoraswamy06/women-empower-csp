@@ -1,0 +1,6 @@
+{
+  "name": "WomenEmpower - Women Empowerment CSP",
+  "description": "Empowering Women Through Education, Skill Development, Financial Awareness, and Equal Social Opportunities. Community Service Project by S.V. College of Engineering, Nellore.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
